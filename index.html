@@ -47,6 +47,15 @@
     li { margin: 6px 0; }
     a { color: #3B5FA8; }
     footer { text-align: center; color: #666; font-size: 0.9em; margin-top: 32px; }
+  body { position: relative; }
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background: url("fondo.jpg") center / cover no-repeat;
+      opacity: 0.3;
+      z-index: -1;
+    }
   </style>
 </head>
 <body>
